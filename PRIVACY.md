@@ -31,3 +31,4 @@ Shizuku является отдельным приложением со свои
 ## Обратная связь
 
 Вопросы о приложении можно задать в [разделе Issues репозитория](https://github.com/ApplicationLuma/HonorSimIcons/issues).
+Электронная почта разработчика: applicationluma@gmail.com
