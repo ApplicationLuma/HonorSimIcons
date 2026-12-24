@@ -39,8 +39,12 @@ HonorSimIcons («Индикаторы SIM») — бесплатное прило
 
 Работоспособность подтверждена на следующих устройствах:
 
-- **HONOR 400 Pro (DNP-NX9)** — MagicOS 11 / Android 17 (API 37).
 - **HONOR 400 (DNY-NX9)** — Android 17 (API 37).
+- **HONOR 400 Pro (DNP-NX9)** — MagicOS 11 / Android 17 (API 37).
+- **HONOR 200 (ELI-NX9)** — Android 17 (API 37).
+- **HONOR 200 Pro (ELP-NX9)** — Android 17 (API 37).
+- **HONOR 600 (VKJ-NX9)** — Android 17 (API 37).
+- **HONOR 600 Pro (VKP-NX9)** — Android 17 (API 37).
 
 На других моделях HONOR работа также возможна при совместимости системного метода и необходимых параметров VoLTE и VoWiFi.
 
